@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Honey it is Mom. This was meant for your sister. "
-    "Please ignore the part about your hair and eat something. Love you."
+    "Honey it is Mom. Ignore the part about your hair, that was for your sister. "
+    "You look great. Eat something. Love you."
 )
 
 
